@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+   <!-- How to Play Button -->
+    <button id="rules-btn">📖 How to Play</button>
+
+    <!-- Modal (Popup) Box -->
+    <div id="rules-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>📖 How to Play</h3>
+            <ul>
+                <li><strong>Step 1:</strong> Press <em>any key</em> on your keyboard to start the game.</li>
+                <li><strong>Step 2:</strong> Watch the flash sequence carefully and memorize the order.</li>
+                <li><strong>Step 3:</strong> Click the colored boxes to repeat the exact same sequence.</li>
+                <li><strong>Step 4:</strong> Each level adds one new color. A wrong click ends the game!</li>
+            </ul>
+        </div>
+    </div>
+</div>
+   <h1>Simon Says Game</h1>
+   <h2>Press Any Key or Tap Screen To Start</h2>
+   <div class="boxs">
+      <div class="line-1">
+         <div class="box red" type = "button" id="red">box-1</div>
+         <div class="box blue" type = "button" id="blue" >box-2</div>
+      </div>
+      <div class="line-2">
+         <div class="box yellow" type = "button" id="yellow">box-3</div>
+         <div class="box green" type = "button" id ="green">box-4</div>
+      </div>
+   </div>
+   <script src="App.js"></script>
+</body>
+</html>
